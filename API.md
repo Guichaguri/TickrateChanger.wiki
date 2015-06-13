@@ -81,7 +81,7 @@ Hardcore mode by crafting a Beacon Block
             TickrateAPI.changeDefaultTickrate(18, false);
         }
     }
-Change the default tickrate to 15 when starting the game. Optional feature by using Tickrate Changer
+Changes the default tickrate to 15 when starting the game. Optional feature by using Tickrate Changer
 
 ## Questions?
 
