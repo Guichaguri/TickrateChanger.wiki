@@ -7,6 +7,42 @@ If you want Tickrate Changer to be an optional feature, you just need to check i
 
 Now you just need to import `me.guichaguri.tickratechanger.api.TickrateAPI` whenever you want to use the API.
 
+## Intermod Communitations (IMC)
+
+```java
+// Simple message, only let you set the server and client tickrate
+FMLInterModComms.sendMessage("tickratechanger", "tickrate", Float.toString(16.5F));
+
+// Complete message, let you set a bunch of values
+NBTTagCompound nbt = new NBTTagCompound();
+nbt.setFloat("tickrate", 16.5F); // When not specified, sets to the default tickrate
+nbt.setString("type", "client"); // When not specified, defaults to "all". See types below
+nbt.setString("player", "Notch"); // (Player name) Only available in "client" type. When specified, changes only a player tickrate instead of all clients
+nbt.setBoolean("save", false); // Only available in "default" type. When true, saves the default tickrate in the config file
+FMLInterModComms.sendMessage("tickratechanger", "tickrate", nbt);
+```
+
+#### Types
+`client`
+From the client-side, changes only the client tickrate
+From the server-side, changes all clients tickrate
+
+`server`
+From the client-side, does nothing
+From the server-side, changes the server tickrate
+
+`map`
+From the client-side, does nothing
+From the server-side, sets the world tickrate but doesn't update it
+
+`default`
+From the client-side, does nothing
+From the server-side, sets the default tickrate but doesn't update it
+
+`all`
+From the client-side, changes only the client tickrate
+From the server-side, changes the server and all clients tickrate
+
 ## Tickrate Changer API Methods
 
 `TickrateAPI.changeTickrate(float ticksPerSecond)`
@@ -71,7 +107,7 @@ This is not checked by the other methods.
             }
         }
     }
-Hardcore mode by crafting a Beacon Block
+Speed up the game after crafting a Beacon Block
 ***
     @Subscribe
     public void postInit(FMLPostInitializationEvent event) {
