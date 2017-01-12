@@ -1,5 +1,5 @@
 ## Basic Setup
-Add the Tickrate Changer jar to your libraries (and libs folder) to start using the API.
+Add the TickrateChanger Dev jar to your libraries (and libs folder) to start using the API.
 
 If you want Tickrate Changer to be an optional feature, you just need to check if Tickrate Changer is installed before executing any method from Tickrate Changer.
 
@@ -8,6 +8,7 @@ If you want Tickrate Changer to be an optional feature, you just need to check i
 Now you just need to import `me.guichaguri.tickratechanger.api.TickrateAPI` whenever you want to use the API.
 
 ## Intermod Communitations (IMC)
+IMC is a replacement for the API. It's a bit harder to use, but you don't need to add TickrateChanger as a dependency
 
 ```java
 // Simple message, only let you set the server and client tickrate
