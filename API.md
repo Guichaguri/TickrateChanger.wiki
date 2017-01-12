@@ -25,24 +25,24 @@ FMLInterModComms.sendMessage("tickratechanger", "tickrate", nbt);
 
 #### Types
 `client`
-From the client-side, changes only the client tickrate
-From the server-side, changes all clients tickrate
+From the client-side, changes only the client tickrate.
+From the server-side, changes all clients tickrate.
 
 `server`
-From the client-side, does nothing
-From the server-side, changes the server tickrate
+From the client-side, does nothing.
+From the server-side, changes the server tickrate.
 
 `map`
-From the client-side, does nothing
-From the server-side, sets the world tickrate but doesn't update it
+From the client-side, does nothing.
+From the server-side, sets the world tickrate but doesn't update it.
 
 `default`
-From the client-side, does nothing
-From the server-side, sets the default tickrate but doesn't update it
+From the client-side, does nothing.
+From the server-side, sets the default tickrate but doesn't update it.
 
 `all`
-From the client-side, changes only the client tickrate
-From the server-side, changes the server and all clients tickrate
+From the client-side, changes only the client tickrate.
+From the server-side, changes the server and all clients tickrate.
 
 ## Tickrate Changer API Methods
 
