@@ -1,5 +1,5 @@
 ### Information/Downloads
-* [Curse Forge](http://minecraft.curseforge.com/mc-mods/230233-tickratechanger)
+* [Curse Forge](https://minecraft.curseforge.com/projects/tickratechanger)
 * [Minecraft Forums](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2421222-tickratechanger-change-the-speed-that-your-game)
 * [Command List](https://github.com/Guichaguri/TickrateChanger/wiki/Commands)
 
